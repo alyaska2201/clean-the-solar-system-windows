@@ -1,6 +1,6 @@
 # Clean the solar system
 
-**[Скачать для Windows x64 · 0.10.0 · ZIP, 179 МБ](https://github.com/alyaska2201/clean-the-solar-system-windows/releases/download/v0.10.0/Clean-the-solar-system-0.10.0-Windows-x64.zip)** · [Все выпуски](https://github.com/alyaska2201/clean-the-solar-system-windows/releases)
+**[Скачать для Windows x64 · 0.10.0 · ZIP, 179 МБ](https://github.com/alyaska2201/clean-the-solar-system-windows/releases/download/v0.10.0/Clean-the-solar-system-0.10.0-Windows-x64.zip?download=1)** · [Все выпуски](https://github.com/alyaska2201/clean-the-solar-system-windows/releases)
 
 Смахни пепел с первой клетки, открой реку и построй деревню. Со временем одна щётка превратится в четыре, жители займутся добычей и расчисткой, а с орбиты ты увидишь огни своих городов. Однопользовательская 3D-игра на русском языке.
 
@@ -8,7 +8,7 @@
 
 ## Как запустить
 
-1. Скачай [архив игры](https://github.com/alyaska2201/clean-the-solar-system-windows/releases/download/v0.10.0/Clean-the-solar-system-0.10.0-Windows-x64.zip) и распакуй его целиком.
+1. Скачай [архив игры](https://github.com/alyaska2201/clean-the-solar-system-windows/releases/download/v0.10.0/Clean-the-solar-system-0.10.0-Windows-x64.zip?download=1) и распакуй его целиком.
 2. Открой папку **Windows**, запусти **Clean the solar system.exe**. Устанавливать движок не нужно.
 3. Выбери **Новая игра**. Практика в Заречье познакомит с управлением. Для игры с сохранением выбери короткую или полную экспедицию.
 
